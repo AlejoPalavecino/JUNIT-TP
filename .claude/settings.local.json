@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradlew.bat test:*)",
+      "Bash(./gradlew test:*)",
+      "Bash(./gradlew:*)",
+      "Bash(java -cp \"build/classes/java/main\" ejercicio1.Main)",
+      "Bash(java -cp \"build/classes/java/main\" ejercicio2.Main)",
+      "Bash(java -cp \"build/classes/java/main\" ejercicio3.Main)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
